@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 배경 -->
+  <rect width="512" height="512" rx="80" fill="#1565C0"/>
+  <!-- 상자 아이콘 -->
+  <rect x="100" y="160" width="312" height="220" rx="16" fill="none" stroke="white" stroke-width="24"/>
+  <path d="M100 230 h312" stroke="white" stroke-width="24"/>
+  <path d="M200 160 v70" stroke="white" stroke-width="24"/>
+  <path d="M312 160 v70" stroke="white" stroke-width="24"/>
+  <!-- 돋보기 -->
+  <circle cx="340" cy="360" r="60" fill="none" stroke="#FFC107" stroke-width="24"/>
+  <line x1="385" y1="405" x2="430" y2="450" stroke="#FFC107" stroke-width="24" stroke-linecap="round"/>
+  <!-- 가운데 텍스트 라인 -->
+  <rect x="150" y="268" width="130" height="20" rx="10" fill="rgba(255,255,255,0.6)"/>
+  <rect x="150" y="304" width="90" height="20" rx="10" fill="rgba(255,255,255,0.4)"/>
+</svg>
